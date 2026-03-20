@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>ooe_dino_game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="gameTitle">총공런너</h1>
+
+    <div id="soundControl">
+        <button id="btnSexy">Sexy Jump🔞</button>
+        <button id="btnCute" class="active">Cute Jump</button>
+        <button id="btnBgm" class="active">BGM: ON</button>
+    </div>
+
+    <div id="game">
+        <div id="background"></div>
+        <div id="flash"></div>
+        <div id="darkOverlay"></div>
+
+        <img id="dino" src="images/dino1.png" alt="dino">
+
+        <div id="score">
+            <span id="hiScore">HI 00000</span>
+            <span id="currentScore">00000</span>
+        </div>
+
+        <div id="startMessage">Click or Press SPACE to Start</div>
+        <div id="gameOverMessage"></div>
+    </div>
+
+    <div id="credit">Game by @0o0e0A</div>
+
+    <div id="gameGuide">
+        CLICK or SPACEBAR JUMP!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
